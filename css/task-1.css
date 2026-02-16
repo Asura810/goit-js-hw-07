@@ -1,0 +1,28 @@
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+#categories {
+  max-width: 440px;
+}
+.item {
+  background-color: #f6f6fe;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+.item h2 {
+  margin: 0 0 16px 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #2e2f42;
+}
+
+.item ul li {
+  background-color: #ffffff;
+  border: 1px solid #808080;
+  border-radius: 6px;
+  padding: 8px 16px;
+  margin-bottom: 8px;
+}

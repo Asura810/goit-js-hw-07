@@ -1,0 +1,19 @@
+.change-color {
+  background-color: #4e75ff;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  width: 148px;
+  height: 40px;
+}
+.change-color:hover {
+  background-color: #6c8cff;
+}
+button {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #fff;
+}
